@@ -165,3 +165,33 @@ The Linear Regression model was selected as the preferred model as it showed a l
 Both models showed limited predictive accuracy. The actual versus predicted and residual plots revealed that the Linear Regression model frequently underestimated longer hospital stays. 
 
 ![Actual vs Predicted](./reports/actual_vs_predicted.png)
+
+## Limitations
+
+- Limited availability of detailed clinical variables.
+- Potential recall or reporting errors in household reported data. 
+- Right skewed distribution of hospital length of stay. 
+- Limited predictive performance of selected models. 
+- Unweighted analysis, limiting generalizability to the overall U.S. population. 
+
+The observed relationships do not establish causation or statistical significance. 
+
+## Future Improvements 
+
+- Incorporate additional clinical predictor variables. 
+- Explore alternative machine learning algorithms. 
+- Investigate alternative approaches to modeling right skewed outcomes. 
+
+## Author
+
+Sydney R. Sailors, BSRC, CRT, RRT
+
+- Master of Science in Data Analytics - Northwest Missouri State University
+- Bachelor of Science in Respiratory Care - University of Kansas Medical Center
+- Respiratory Therapist
+
+## Acknowledgements
+
+- Agency for Healthcare Research and Quality (AHRQ)
+- Medical Expenditure Panel Survey (MEPS)
+- Northwest Missouri State University
