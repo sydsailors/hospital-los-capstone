@@ -91,3 +91,77 @@ of hospital length of stay and identify relationships between variables.
 
 The distribution was positively skewed, or right skewed, which indicates that most hospitalizations were relatively short.
 
+### Key Findings
+
+- Patients who reported excellent physical health averaged 3.16 nights at the hospital, while those who reported poor physical health averaged 7.22 nights at the hospital.
+- Patients who reported excellent mental health averaged 3 nights and patients who reported poor mental health averaged 8.34 nights. 
+- Patients who reported having diabetes averaged 5.87 nights at the hospital, compared to an average of 4.46 nights for those without diabetes.
+- Northeast had the highest average length of stay at 5.37 nights, while the West had the lowest average length of stay at 3.9 nights.
+
+## Predictive Modeling
+
+I used two machine learning algorithms to analyze my data:
+
+- Linear Regression 
+- Decision Tree Regression
+
+### Target Variable
+
+`NUMNIGHX` - Number of nights spent in the hospital. 
+
+### Predictor Variables
+
+- `AGE24X` 
+- `SEX`
+- `RACETHX`
+- `RTHLTH53`
+- `MNHLTH53`
+- `INSCOV24`
+- `REGION24`
+- `EMERROOM`
+- `ANYOPER`
+- `RSNINHOS`
+- `DIABDX M18`
+- `HIBPDX`
+- `CHDDX`
+- `STRKDX`
+- `ASTHDX`
+
+### Training and Testing 
+
+- Training dataset: 1,522 hospital stays.
+- Testing dataset: 390 hospital stays. 
+- Patient-grouped splitting `GroupShuffleSplit`.
+- Five-fold grouped cross-validation using `GroupKFold`.
+- Median imputation for missing numerical values. 
+- Most-frequent imputation for missing categorical values.
+- One-hot encoding for categorical variables. 
+
+## Model Evaluation
+
+Models were evaluated using:
+
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- R² (Coefficient of Determination)
+
+### Cross-Validation Results
+
+| Model | MAE (nights) | RMSE (nights) | R² |
+|---|---:|---:|---:|
+| Linear Regression | 3.963 | 7.918 | 0.016 |
+| Decision Tree Regression | 3.925 | 8.761 | -0.223 |
+
+The Linear Regression model was selected as the preferred model as it showed a lower RMSE and higher R². 
+
+### Linear Regression Test Results 
+
+| Metric | Result |
+|---|---:|
+| MAE | 4.025 nights |
+| RMSE | 7.454 nights |
+| R² | 0.007 |
+
+Both models showed limited predictive accuracy. The actual versus predicted and residual plots revealed that the Linear Regression model frequently underestimated longer hospital stays. 
+
+![actual vs predicted](../reports/actual_vs_predicted.png)
