@@ -23,3 +23,8 @@ Analytics program at Northwest Missouri State University.
 
 ## Data Sources
 
+Data used for this project was obtained from the Agency for Healthcare Research and Quality's 
+(AHRQ) Medical Expenditure Panel Survey (MEPS). 
+
+- [MEPS HC-254D: 2024 Hospital Inpatient Stays](https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-254D)
+- [MEPS HC-256: 2024 Full Year Consolidated Data](https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-256)
