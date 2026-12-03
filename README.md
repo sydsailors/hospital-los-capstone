@@ -164,4 +164,4 @@ The Linear Regression model was selected as the preferred model as it showed a l
 
 Both models showed limited predictive accuracy. The actual versus predicted and residual plots revealed that the Linear Regression model frequently underestimated longer hospital stays. 
 
-![actual vs predicted](../reports/actual_vs_predicted.png)
+![Actual vs Predicted](./reports/actual_vs_predicted.png)
