@@ -62,4 +62,32 @@ level and hospitalization level information.
 - Interpretation
 - Final report
 
-## 
+## Data Preparation
+
+The data preparation step included:
+
+- Selecting relevant attributes from both MEPS datasets.
+- Identifying and replacing special numerical missing value codes. 
+- Examining multiple patient identifiers.
+- Merging the datasets using left join. 
+- Retaining multiple hospitalizations associated with the same patient.
+- Exporting the cleaned dataset. 
+
+## Exploratory Data Analysis
+
+Exploratory data analysis was performed using descriptive statistics, performing group comparisons, 
+and creating visualizations such as box plots, histograms, and bar charts to examine the distribution 
+of hospital length of stay and identify relationships between variables. 
+
+### Length of Stay Summary 
+| Statistic | Length of Stay |
+|---|---:|
+| Number of hospital stays | 1,912 |
+| Mean | 4.88 nights |
+| Median | 3 nights |
+| Minimum | 1 night |
+| Maximum | 155 nights |
+| Potential outliers | 156 stays |
+
+The distribution was positively skewed, or right skewed, which indicates that most hospitalizations were relatively short.
+
