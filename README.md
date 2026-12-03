@@ -28,3 +28,38 @@ Data used for this project was obtained from the Agency for Healthcare Research 
 
 - [MEPS HC-254D: 2024 Hospital Inpatient Stays](https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-254D)
 - [MEPS HC-256: 2024 Full Year Consolidated Data](https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-256)
+
+| Dataset | Records | Attributes |
+|---|---:|---:|
+| Hospital Inpatient Stays | 1,912 | 50 |
+| Full Year Consolidated Data | 19,140 | 1,615 |
+| Final Cleaned Dataset | 1,912 | 20 |
+
+The datasets were merged using the common person identifier (`DUPERSID`) to incorporate both patient 
+level and hospitalization level information.
+
+## Tools and Technologies
+
+- Python
+- pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- scikit-learn
+- Jupyter Notebooks
+- Visual Studio Code 
+- Git and GitHub
+- uv
+- LaTeX and Overleaf
+
+## Project Methodology
+
+- Topic selection
+- Data collection
+- Data preparation
+- Exploratory data analysis
+- Analysis and visualization
+- Interpretation
+- Final report
+
+## 
